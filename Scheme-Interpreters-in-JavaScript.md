@@ -30,6 +30,7 @@
 3. jsScheme (not maintained)
 4. Biwascheme
 5. Gambit
+5. LIPS (https://lips.js.org/)
 5. Gauche
 6. Chibi Scheme (tiny library to use as an extension & scripting language in C programs; works on Emscripten)
 6. Schism (compiler from Scheme to WebAssembly)
