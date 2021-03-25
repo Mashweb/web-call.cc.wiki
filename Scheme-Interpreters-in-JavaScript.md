@@ -15,6 +15,7 @@
 10. [Wikipedia's Category:Scheme (programming language) implementations](https://en.wikipedia.org/wiki/Category:Scheme_(programming_language)_implementations)
 11. [Rosettacode.org's Category:Scheme Implementations](http://rosettacode.org/wiki/Category:Scheme_Implementations)
 12. [Scheme Web Dev](https://web.scheme.org/)
+13. [Scheme section of "languages that compile to JavaScript"](https://github.com/jashkenas/coffeescript/wiki/List-of-languages-that-compile-to-JS#lisp-scheme)
 
 ## Some interesting reads about Scheme interpreters in JavaScript:
 
