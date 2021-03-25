@@ -14,3 +14,13 @@ Some interesting readings about Scheme interpreters in JavaScript:
 2. [Implementing a performant scheme interpreter for the web in asm.js, Noah Van Es, Jens Nicolay, Quentin Stievenart, Theo D’Hondt, Coen De Roover](http://isiarticles.com/bundles/Article/pre/pdf/126226.pdf) - PDF available as a free download
 3. [Implementing a performant scheme interpreter for the web in asm.js, Noah Van Es, Jens Nicolay, Quentin Stievenart, Theo D’Hondt, Coen De Roover (ACM citation)](https://dl.acm.org/doi/10.1016/j.cl.2017.02.002)
 
+***
+
+See:
+
+1. Whalesong and its predecessor
+2. RacketScript
+3. jsScheme (not maintained)
+4. Biwascheme
+[others to be added when I have time]
+
