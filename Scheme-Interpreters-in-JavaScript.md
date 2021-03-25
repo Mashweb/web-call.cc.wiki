@@ -17,6 +17,7 @@
 
 ## Some interesting reads about Scheme interpreters in JavaScript:
 
+1. [Paper on Whalesong](https://cs.brown.edu/~sk/Publications/Papers/Published/yk-whalesong-racket-browser/paper.pdf)
 1. [A performant scheme interpreter in asm.js, Noah Van Es, Jens Nicolay, Quentin Stievenart, Theo D’Hondt, Coen De Roover](https://www.semanticscholar.org/paper/A-performant-scheme-interpreter-in-asm.js-Es-Nicolay/fb309cb6b5b46923eaa25a22bdd9c01bbc4f1b27) - PDF available as a free download
 2. [Implementing a performant scheme interpreter for the web in asm.js, Noah Van Es, Jens Nicolay, Quentin Stievenart, Theo D’Hondt, Coen De Roover](http://isiarticles.com/bundles/Article/pre/pdf/126226.pdf) - PDF available as a free download
 3. [Implementing a performant scheme interpreter for the web in asm.js, Noah Van Es, Jens Nicolay, Quentin Stievenart, Theo D’Hondt, Coen De Roover (ACM citation)](https://dl.acm.org/doi/10.1016/j.cl.2017.02.002)
