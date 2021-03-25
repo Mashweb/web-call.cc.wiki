@@ -9,6 +9,7 @@ Some possibly good lists of Scheme interpreters in JavaScript:
 7. [a googling of: scheme online](https://www.google.com/search?q=scheme+online)
 8. [the list of implementations in Wikipedia's entry for Scheme (programming language)](https://en.wikipedia.org/wiki/Scheme_(programming_language)#Implementations)
 9. [Wikipedia's Category:Scheme (programming language) implementations](https://en.wikipedia.org/wiki/Category:Scheme_(programming_language)_implementations)
+10. [Rosettacode.org's Category:Scheme Implementations](http://rosettacode.org/wiki/Category:Scheme_Implementations)
 
 ***
 
