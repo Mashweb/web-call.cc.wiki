@@ -24,7 +24,7 @@
 
 ## Scheme Implementations for the browser
 
-1. Whalesong and its predecessor
+1. Whalesong and its predecessor, Moby
 2. RacketScript
 3. jsScheme (not maintained)
 4. Biwascheme
