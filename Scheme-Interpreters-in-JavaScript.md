@@ -7,9 +7,11 @@ Some possibly good lists of Scheme interpreters in JavaScript:
 5. [a googling of: scheme "asm.js"](https://www.google.com/search?q=scheme+%22asm.js%22)
 6. [a googling of: scheme site:repl.it](https://www.google.com/search?q=scheme+site)
 7. [a googling of: scheme online](https://www.google.com/search?q=scheme+online)
-8. [the list of implementations in Wikipedia's entry for Scheme (programming language)](https://en.wikipedia.org/wiki/Scheme_(programming_language)#Implementations)
-9. [Wikipedia's Category:Scheme (programming language) implementations](https://en.wikipedia.org/wiki/Category:Scheme_(programming_language)_implementations)
-10. [Rosettacode.org's Category:Scheme Implementations](http://rosettacode.org/wiki/Category:Scheme_Implementations)
+8. [a googling of: scheme webassembly](https://www.google.com/search?q=scheme+webassembly)
+9. [a googling of: emscripten scheme](https://www.google.com/search?q=emscripten+scheme)
+9. [the list of implementations in Wikipedia's entry for Scheme (programming language)](https://en.wikipedia.org/wiki/Scheme_(programming_language)#Implementations)
+10. [Wikipedia's Category:Scheme (programming language) implementations](https://en.wikipedia.org/wiki/Category:Scheme_(programming_language)_implementations)
+11. [Rosettacode.org's Category:Scheme Implementations](http://rosettacode.org/wiki/Category:Scheme_Implementations)
 
 ***
 
@@ -28,9 +30,16 @@ See:
 3. jsScheme (not maintained)
 4. Biwascheme
 5. Gauche
+6. Chibi Scheme (tiny library to use as an extension & scripting language in C programs; works on Emscripten)
+6. Schism (compiler from Scheme to WebAssembly)
+7. [a Scheme-to-Rust compiler built in Rust](https://medium.com/@seanchen/a-scheme-to-webassembly-compiler-part-0-d1ff2501565a) (with step-by-step implementation details by a first-time Schemer)
 [others to be added when I have time]
 
 ***
+
+WTF?
+
+1. [Wasm/k: Delimited Continuations for WebAssembly](https://arxiv.org/pdf/2010.01723)
 
 Useful?
 
