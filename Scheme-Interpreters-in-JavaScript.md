@@ -5,6 +5,10 @@ Some possibly good lists of Scheme interpreters in JavaScript:
 3. [a googling of: scheme webassembly](https://www.google.com/search?q=scheme+webassembly)
 4. [a googling of: javascript site:schemers.org](https://www.google.com/search?q=javascript+site)
 5. [a googling of: scheme "asm.js"](https://www.google.com/search?q=scheme+%22asm.js%22)
+6. [a googling of: scheme site:repl.it](https://www.google.com/search?q=scheme+site)
+7. [a googling of: scheme online](https://www.google.com/search?q=scheme+online)
+8. [the list of implementations in Wikipedia's entry for Scheme (programming language)](https://en.wikipedia.org/wiki/Scheme_(programming_language)#Implementations)
+9. [Wikipedia's Category:Scheme (programming language) implementations](https://en.wikipedia.org/wiki/Category:Scheme_(programming_language)_implementations)
 
 ***
 
@@ -22,5 +26,12 @@ See:
 2. RacketScript
 3. jsScheme (not maintained)
 4. Biwascheme
+5. Gauche
 [others to be added when I have time]
 
+***
+
+Useful?
+
+1. https://github.com/swank-js/swank-js
+2. https://socket.io/ (used by swank-js and maybe useful to us in other ways)
