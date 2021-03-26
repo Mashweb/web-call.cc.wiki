@@ -8,4 +8,4 @@ Please refer to [web-call.cc](https://web-call.cc/) and [Mashweb.Club](https://m
 
 "Typical modern user interactions are most likely impoverished because it is very difficult and expensive to create intricate interactions with many desirable affordances. The complexity will be unmanageable if event handling is programmed with callbacks, promises, and async/await, without anything more like the human processes that they must emulate."
 
-Please comment.
+Please comment and share.
