@@ -9,3 +9,5 @@ Please refer to [web-call.cc](https://web-call.cc/) and [Mashweb.Club](https://m
 "Typical modern user interactions are most likely impoverished because it is very difficult and expensive to create intricate interactions with many desirable affordances. The complexity will be unmanageable if event handling is programmed with callbacks, promises, and async/await, without anything more like the human processes that they must emulate."
 
 Please comment and share.
+
+Here's a workable note added to a Linkedin connection request: "______, we have some similar tech interests. I have created a web framework that uses an interpreter running on top of JavaScript to implement a flexible control operator (syntax) for sequential event-driven programming, without callbacks, promises, or async/wait. Have a look: https://bit.ly/3lV1knf"
