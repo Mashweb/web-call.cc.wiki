@@ -1,7 +1,7 @@
 # Highlighter Concept
 Updates: 3/26/2021
 
-There are a lot of tasks embedded in building the Zen Highlighter, so let's break this down.
+Tom: There are a lot of tasks embedded in building the Zen Highlighter, so let's break this down.
 
 # Key ideas
 1.    We are not stuck with the search capabilities of the document provider or the browser
