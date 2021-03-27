@@ -19,8 +19,8 @@ Here I will dump links and key points related to asynchronous JavaScript.
 > ReactiveX is a combination of ideas from the observer and the iterator patterns and from functional programming.
 
 ## Top sources
-1. ["An API for asynchronous programming with observable streams"](http://reactivex.io/)
 1. RxJS is just the reactive extensions library for JavaScript. See ["About RxJS"](https://www.rxjs.live/).
+1. ["An API for asynchronous programming with observable streams"](http://reactivex.io/)
 1. ["The Interactive Extensions for JavaScript"](https://github.com/ReactiveX/IxJS)
 
 # Article series on MDN
