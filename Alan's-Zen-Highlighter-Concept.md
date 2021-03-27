@@ -11,6 +11,7 @@ Tom says: There are a lot of tasks embedded in building the Zen Highlighter, so 
 1.    Can augment with domain-specific search capabilities, e.g. chemistry, biology, computer science
 
 Tom says:
+
 #1: Good, but there is a Google operator "site:xyz.com these are my search terms", which most non-technical users probably don't know about. Still, the Zen Highlighter should be dog food for us, not for an undefined, un-"monetized" "crowd in the cloud". The Zen Highlighter should be something that *I* would want to use (mostly because I'm paying for it).
 
 #2: See my point for key idea #1.
