@@ -1,3 +1,5 @@
+I envision that there will be various levels and classes of Zen user interaction. I will try to list them in this wiki page.
+
 # Zen user interactions based upon hooking up HTML5 APIs to Zen's Scheme-in-the-browser
 
 Note that [the full list of HTML5 APIs](https://developer.mozilla.org/en-US/docs/Web/API) is quite long, but here are some that might interest us the most:
