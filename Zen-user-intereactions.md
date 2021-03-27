@@ -5,10 +5,11 @@ I envision that there will be various levels and classes of Zen user interaction
 Note that [the full list of HTML5 APIs](https://developer.mozilla.org/en-US/docs/Web/API) is quite long, but here are some that might interest us the most:
 
 1. [Pointer events](https://developer.mozilla.org/en-US/docs/Web/API/Pointer_events) - see note [1] below
+1. [Pointer Lock](https://developer.mozilla.org/en-US/docs/Web/API/Pointer_Lock_API) - see note [2] below
 1. [HTML drag and drop](https://developer.mozilla.org/en-US/docs/Web/API/HTML_Drag_and_Drop_API)
 1. [File drag and drop](https://developer.mozilla.org/en-US/docs/Web/API/HTML_Drag_and_Drop_API/File_drag_and_drop)
 1. [Clipboard](https://developer.mozilla.org/en-US/docs/Web/API/Clipboard_API)
-1. [Intersection Observer API](https://developer.mozilla.org/en-US/docs/Web/API/Intersection_Observer_API) - well supported in browsers; see note [2] below
+1. [Intersection Observer API](https://developer.mozilla.org/en-US/docs/Web/API/Intersection_Observer_API) - well supported in browsers; see note [3] below
 1. [Navigation Timing API](https://developer.mozilla.org/en-US/docs/Web/API/Navigation_timing_API)
 1. [Gamepad](https://developer.mozilla.org/en-US/docs/Web/API/Gamepad_API) - not just for Xbox or PS, see [MacWorld article](https://www.macworld.co.uk/how-to/use-ps4-xbox-controller-mac-3626259/) or [CNet article](https://www.cnet.com/how-to/how-to-connect-ps4-xbox-one-controller-to-a-mac/)
 1. [Fetch](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API) - a bit like jQuery.ajax(), but better
@@ -29,5 +30,6 @@ Note that [the full list of HTML5 APIs](https://developer.mozilla.org/en-US/docs
 # Notes
 
 1. > Much of today's web content assumes the user's pointing device will be a mouse. However, since many devices support other types of pointing input devices, such as pen/stylus and touch surfaces, extensions to the existing pointing device event models are needed. Pointer events address that need.
+1. > The Pointer Lock API (formerly called Mouse Lock API) provides input methods based on the movement of the mouse over time (i.e., deltas), not just the absolute position of the mouse cursor in the viewport. It gives you access to raw mouse movement, locks the target of mouse events to a single element, eliminates limits on how far mouse movement can go in a single direction, and removes the cursor from view. It is ideal for first person 3D games, for example. More than that, the API is useful for any applications that require significant mouse input to control movements, rotate objects, and change entries, for example allowing users to control the viewing angle by moving the mouse around without any button clicking. The buttons are then freed up for other actions. Other examples include apps for viewing maps or satellite imagery.
 1. > The Intersection Observer API provides a way to asynchronously observe changes in the intersection of a target element with an ancestor element or with a top-level document's viewport.
 Historically, detecting visibility of an element, or the relative visibility of two elements in relation to each other, has been a difficult task for which solutions have been unreliable and prone to causing the browser and the sites the user is accessing to become sluggish. As the web has matured, the need for this kind of information has grown. Intersection information is needed for many reasons, such as... .
