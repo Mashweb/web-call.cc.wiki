@@ -61,8 +61,9 @@ program editor](https://web-call.cc/visual-programming.html)).
 
 ***
 
-Tom says:
 # Where to go from here
+Tom says:
+
 The Dojo Toolkit might provide more fodder for ideas.  See [https://github.com/Mashweb/web-call.cc/wiki/Zen-Widgets:-Their-Creation,-Manipulation,-and-Affordances](https://github.com/Mashweb/web-call.cc/wiki/Zen-Widgets:-Their-Creation,-Manipulation,-and-Affordances).
 
 I have begun editing a wiki page that will help us adapt and adopt some of your ideas quickly: [Zen user intereactions](https://github.com/Mashweb/web-call.cc/wiki/Zen-user-intereactions).
