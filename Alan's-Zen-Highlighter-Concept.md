@@ -1,7 +1,7 @@
 # Highlighter Concept
 Updates: 3/26/2021
 
-Tom: There are a lot of tasks embedded in building the Zen Highlighter, so let's break this down.
+Tom says: There are a lot of tasks embedded in building the Zen Highlighter, so let's break this down.
 
 # Key ideas
 1.    We are not stuck with the search capabilities of the document provider or the browser
@@ -10,6 +10,7 @@ Tom: There are a lot of tasks embedded in building the Zen Highlighter, so let's
 1.    Search understands the DOM structure, not just plain text
 1.    Can augment with domain-specific search capabilities, e.g. chemistry, biology, computer science
 
+Tom says:
 #1: Good, but there is a Google operator "site:xyz.com these are my search terms", which most non-technical users probably don't know about. Still, the Zen Highlighter should be dog food for us, not for an undefined, un-"monetized" "crowd in the cloud". The Zen Highlighter should be something that *I* would want to use (mostly because I'm paying for it).
 
 #2: See my point for key idea #1.
@@ -59,6 +60,7 @@ program editor](https://web-call.cc/visual-programming.html)).
 
 ***
 
+Tom says:
 # Where to go from here
 The Dojo Toolkit might provide more fodder for ideas.  See [https://github.com/Mashweb/web-call.cc/wiki/Zen-Widgets:-Their-Creation,-Manipulation,-and-Affordances](https://github.com/Mashweb/web-call.cc/wiki/Zen-Widgets:-Their-Creation,-Manipulation,-and-Affordances).
 
