@@ -26,9 +26,9 @@ Here I will dump links and key points related to asynchronous JavaScript.
 
 # Article series on MDN
 
-## [Module "Asynchronous JavaScript"](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Asynchronous)
-## ["General asynchronous programming concepts" (skippable)](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Asynchronous/Concepts)
-## ["Introducing asynchronous JavaScript" (callbacks and promises)](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Asynchronous/Introducing)
-## ["Graceful asynchronous programming with Promises"](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Asynchronous/Promises)
-## ["Making asynchronous programming easier with async and await"](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Asynchronous/Async_await) (syntactic sugar on top of promises)
-## ["Choosing the right approach"](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Asynchronous/Choosing_the_right_approach)
+1. [Module "Asynchronous JavaScript"](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Asynchronous)
+1. ["General asynchronous programming concepts" (skippable)](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Asynchronous/Concepts)
+1. ["Introducing asynchronous JavaScript" (callbacks and promises)](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Asynchronous/Introducing)
+1. ["Graceful asynchronous programming with Promises"](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Asynchronous/Promises)
+1. ["Making asynchronous programming easier with async and await"](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Asynchronous/Async_await) (syntactic sugar on top of promises)
+1. ["Choosing the right approach"](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Asynchronous/Choosing_the_right_approach)
