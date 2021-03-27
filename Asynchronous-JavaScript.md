@@ -13,6 +13,7 @@ Here I will dump links and key points related to asynchronous JavaScript.
 
 ## Miscellaneous but good articles
 1. ["An Animated Intro to RxJS" on css-tricks.com](https://css-tricks.com/animated-intro-rxjs/)
+1. [GitBook "Learn RxJS"](https://www.learnrxjs.io/)
 
 # ReactiveX
 
