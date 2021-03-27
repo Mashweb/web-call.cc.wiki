@@ -10,10 +10,12 @@ Note that [the full list of HTML5 APIs](https://developer.mozilla.org/en-US/docs
 1. [Intersection Observer API](https://developer.mozilla.org/en-US/docs/Web/API/Intersection_Observer_API) - well supported in browsers; see note [1] at the bottom of this page
 1. [Gamepad](https://developer.mozilla.org/en-US/docs/Web/API/Gamepad_API) - not just for Xbox or PS, see [MacWorld article](https://www.macworld.co.uk/how-to/use-ps4-xbox-controller-mac-3626259/) or [CNet article](https://www.cnet.com/how-to/how-to-connect-ps4-xbox-one-controller-to-a-mac/)
 1. [Fetch](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API) - a bit like jQuery.ajax(), but better
+1. [Media Source API](https://developer.mozilla.org/en-US/docs/Web/API/Media_Source_Extensions_API)
 1. [Canvas](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API)
 1. [WebGL](https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API)
 1. [Channel messaging](https://developer.mozilla.org/en-US/docs/Web/API/Channel_Messaging_API)
 1. [Contact picker](https://developer.mozilla.org/en-US/docs/Web/API/Contact_Picker_API)
+1. [Long Tasks API](https://developer.mozilla.org/en-US/docs/Web/API/Long_Tasks_API) - not well supported by browsers, but might be useful for debugging
 1. [MediaStream Image Capture API](https://developer.mozilla.org/en-US/docs/Web/API/MediaStream_Image_Capture_API) - experimental, not well supported by browsers
 1. [Content index](https://developer.mozilla.org/en-US/docs/Web/API/Content_Index_API) - experimental, not well supported by browsers
 1. [IndexedDB API](https://developer.mozilla.org/en-US/docs/Web/API/IndexedDB_API) - complicated API for Web Workers
