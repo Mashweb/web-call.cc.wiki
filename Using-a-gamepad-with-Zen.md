@@ -13,3 +13,4 @@ Let's imagine what a cheap (USD 25 - 65 on Amazon.com for a decent one) game con
 # Articles on using the gamepad API in web apps
 1. ["Using The Gamepad API In Web Games" on SmashingMagazine](https://www.smashingmagazine.com/2015/11/gamepad-api-in-web-games/)
 1. ["Navigating the web with a gamepad"](https://www.voorhoede.nl/en/blog/navigating-the-web-with-a-gamepad/)
+1. ["How Not To Interact With Your Web App With A PS4 Controller."](https://itnext.io/how-not-to-interact-with-your-web-app-with-a-ps4-controller-a3e3036a2f6e)
