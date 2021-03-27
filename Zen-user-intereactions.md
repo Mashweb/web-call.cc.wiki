@@ -1,0 +1,11 @@
+# Zen user interactions based upon hooking up HTML5 APIs to Zen's Scheme-in-the-browser
+
+Note that [the full list of HTML5 APIs](https://developer.mozilla.org/en-US/docs/Web/API) is quite long, but here are some that might interest us the most:
+
+1. [File drag and drop](https://developer.mozilla.org/en-US/docs/Web/API/HTML_Drag_and_Drop_API/File_drag_and_drop)
+1. [Clipboard](https://developer.mozilla.org/en-US/docs/Web/API/Clipboard_API)
+1. [Canvas](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API)
+1. [WebGL](https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API)
+1. [Channel messaging](https://developer.mozilla.org/en-US/docs/Web/API/Channel_Messaging_API)
+1. [Contact picker](https://developer.mozilla.org/en-US/docs/Web/API/Contact_Picker_API)
+1. [Content index](https://developer.mozilla.org/en-US/docs/Web/API/Content_Index_API) - experimental, not well supported by browsers
