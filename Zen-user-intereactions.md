@@ -4,11 +4,11 @@ I envision that there will be various levels and classes of Zen user interaction
 
 Note that [the full list of HTML5 APIs](https://developer.mozilla.org/en-US/docs/Web/API) is quite long, but here are some that might interest us the most:
 
-1. [Pointer events](https://developer.mozilla.org/en-US/docs/Web/API/Pointer_events) - see Note 1 below
+1. [Pointer events](https://developer.mozilla.org/en-US/docs/Web/API/Pointer_events) - see note [1] below
 1. [HTML drag and drop](https://developer.mozilla.org/en-US/docs/Web/API/HTML_Drag_and_Drop_API)
 1. [File drag and drop](https://developer.mozilla.org/en-US/docs/Web/API/HTML_Drag_and_Drop_API/File_drag_and_drop)
 1. [Clipboard](https://developer.mozilla.org/en-US/docs/Web/API/Clipboard_API)
-1. [Intersection Observer API](https://developer.mozilla.org/en-US/docs/Web/API/Intersection_Observer_API) - well supported in browsers; see note [1] at the bottom of this page
+1. [Intersection Observer API](https://developer.mozilla.org/en-US/docs/Web/API/Intersection_Observer_API) - well supported in browsers; see note [2] at the bottom of this page
 1. [Navigation Timing API](https://developer.mozilla.org/en-US/docs/Web/API/Navigation_timing_API)
 1. [Gamepad](https://developer.mozilla.org/en-US/docs/Web/API/Gamepad_API) - not just for Xbox or PS, see [MacWorld article](https://www.macworld.co.uk/how-to/use-ps4-xbox-controller-mac-3626259/) or [CNet article](https://www.cnet.com/how-to/how-to-connect-ps4-xbox-one-controller-to-a-mac/)
 1. [Fetch](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API) - a bit like jQuery.ajax(), but better
