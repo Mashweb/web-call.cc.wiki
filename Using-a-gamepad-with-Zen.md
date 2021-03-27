@@ -11,14 +11,14 @@ Let's imagine what a cheap (USD 25 - 65 on Amazon.com for a decent one) game con
 1. [Demo mentioned in SmashingMagazine article](http://charliejwalter.net/gamepad/demos/main/)
 
 # Articles on using the gamepad API in web apps
+1. ["Using the Gamepad API" on MDN](https://developer.mozilla.org/en-US/docs/Web/API/Gamepad_API/Using_the_Gamepad_API)
 1. ["Using The Gamepad API In Web Games" on SmashingMagazine](https://www.smashingmagazine.com/2015/11/gamepad-api-in-web-games/)
 1. ["Navigating the web with a gamepad"](https://www.voorhoede.nl/en/blog/navigating-the-web-with-a-gamepad/)
 1. ["How Not To Interact With Your Web App With A PS4 Controller."](https://itnext.io/how-not-to-interact-with-your-web-app-with-a-ps4-controller-a3e3036a2f6e)
 1. ["Gamepad Debugger"](https://webapistudio.com/#/gamepad/debugger)
 
-# Other references
+# Non-gamepad, but related references
 
-1. ["Using the Gamepad API" on MDN](https://developer.mozilla.org/en-US/docs/Web/API/Gamepad_API/Using_the_Gamepad_API)
 1. ["Feature: WebHID (Human Interface Device)" on chromestatus.com](https://www.chromestatus.com/feature/5172464636133376)
 1. ["Connecting to uncommon HID devices" on web.dev](https://web.dev/hid/)
 1. ["Human interface devices on the web: a few quick examples"](https://web.dev/hid-examples/) - with demos
