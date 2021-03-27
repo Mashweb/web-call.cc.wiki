@@ -2,7 +2,7 @@ I envision that there will be various levels and classes of Zen user interaction
 
 # Zen user interactions based upon hooking up HTML5 APIs to Zen's Scheme-in-the-browser
 
-Note that [the full list of HTML5 APIs](https://developer.mozilla.org/en-US/docs/Web/API) is quite long, but below I've listed some that might interest us the most. I have left out APIs that don't work on the popular web browsers (except for Explorer, which I ignore) and APIs that don't work on Safari iOS (with a view that Zen might someday work on touch screens).
+Note that [the full list of HTML5 APIs](https://developer.mozilla.org/en-US/docs/Web/API) is quite long, but below I've listed some that might interest us the most. I have left out APIs that don't work on the popular web browsers (except for Explorer, which I ignore) and APIs that don't work on Safari iOS (with a view that Zen might someday soon work on touch screens).
 
 1. [Pointer events](https://developer.mozilla.org/en-US/docs/Web/API/Pointer_events) - see note [1] below
 1. [Pointer Lock](https://developer.mozilla.org/en-US/docs/Web/API/Pointer_Lock_API) - see note [2] below
