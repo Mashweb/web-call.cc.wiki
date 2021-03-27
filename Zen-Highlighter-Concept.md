@@ -62,6 +62,8 @@ program editor](https://web-call.cc/visual-programming.html)).
 # Where to go from here
 The Dojo Toolkit might provide more fodder for ideas.  See [https://github.com/Mashweb/web-call.cc/wiki/Zen-Widgets:-Their-Creation,-Manipulation,-and-Affordances](https://github.com/Mashweb/web-call.cc/wiki/Zen-Widgets:-Their-Creation,-Manipulation,-and-Affordances).
 
+I have begun editing a wiki page that will help us adapt and adopt some of your ideas quickly: [Zen user intereactions](https://github.com/Mashweb/web-call.cc/wiki/Zen-user-intereactions).
+
 Note that it is easy to "embed" videos in a Zen web page.  (See [how easy it is to "embed" a YouTube video in a GitHub wiki](https://stackoverflow.com/a/16079387), for example.)  That is actually something I would like to do, because I find prominent people are often interviewed for the news.
 
-I will work on your ideas some more later today, Alan. You have brought up a lot of good ideas. I don't want to shoot them down. Let's see how they can help tech savvy people like us. ;-) -Tom
+I will work on your ideas some more later today, Alan. You have come up with a lot of good ideas. I don't want to shoot them down. Let's see how we can develop them quickly so they can help tech savvy people like us. ;-) -Tom
