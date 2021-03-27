@@ -10,7 +10,7 @@ There are a lot of tasks embedded in building the Zen Highlighter, so let's brea
 1.    Search understands the DOM structure, not just plain text
 1.    Can augment with domain-specific search capabilities, e.g. chemistry, biology, computer science
 
-#1: Good, but there is a Google operator "site:xyz.com these are my search terms", which most non-technical users probably don't know about. Still, the Zen Highlighter should be dog food for us, not for an undefined, un "monetized" "crowd in the cloud". The Zen Highlighter should be something that *I* would want to use (mostly because I'm paying for it).
+#1: Good, but there is a Google operator "site:xyz.com these are my search terms", which most non-technical users probably don't know about. Still, the Zen Highlighter should be dog food for us, not for an undefined, un-"monetized" "crowd in the cloud". The Zen Highlighter should be something that *I* would want to use (mostly because I'm paying for it).
 
 #2: See my point for key idea #1.
 
@@ -56,3 +56,10 @@ program editor](https://web-call.cc/visual-programming.html)).
 # Paragraphs
 1.    Can have all of the same capabilities for paragraphs instead of sentences (and might even be easier)
 1.    Can do DOM aware operations like get intro paragraph and/or closing paragraph for every section
+
+***
+
+# Where to go from here
+The Dojo Toolkit might provide more fodder for ideas.  See [https://github.com/Mashweb/web-call.cc/wiki/Zen-Widgets:-Their-Creation,-Manipulation,-and-Affordances](https://github.com/Mashweb/web-call.cc/wiki/Zen-Widgets:-Their-Creation,-Manipulation,-and-Affordances).
+
+Note that it is easy to "embed" videos in a Zen web page.  (See [how easy it is to "embed" a YouTube video in a GitHub wiki](https://stackoverflow.com/a/16079387), for example.)  That is actually something I would like to do, because I find prominent people are often interviewed for the news.
