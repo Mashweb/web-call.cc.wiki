@@ -27,6 +27,7 @@ Note that [the full list of HTML5 APIs](https://developer.mozilla.org/en-US/docs
 1. [Encrypted media](https://developer.mozilla.org/en-US/docs/Web/API/Encrypted_Media_Extensions_API)
 1. [File and directory entries](https://developer.mozilla.org/en-US/docs/Web/API/File_and_Directory_Entries_API) - don't use this until it is no longer marked experimental
 1. [File System Access](https://developer.mozilla.org/en-US/docs/Web/API/File_System_Access_API) - browser compatibility unknown, but this page's "See also" link leads us to a [demo that works on Chrome (see the section "Try it")](https://web.dev/file-system-access/)
+1. [WebSockets](https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API) - two-way interactive communication session between the user's browser and a server
 1. [WebRTC API](https://developer.mozilla.org/en-US/docs/Web/API/WebRTC_API) - interesting
 
 # Notes
