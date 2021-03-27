@@ -14,10 +14,14 @@ Please refer to [web-call.cc](https://web-call.cc/) and [Mashweb.Club](https://m
 
 Here's a workable note added to a Linkedin connection request: "______, we have some similar tech interests. I have created a web framework that uses an interpreter running on top of JavaScript to implement a flexible control operator (syntax) for sequential event-driven programming, without callbacks, promises, or async/wait. Have a look: https://bit.ly/3lV1knf"
 
+# ACM SIGPLAN "pitch"
+
 Please compare and contrast my elevator pitch with [the article on Whalesong published the ACM SIGPLAN Notices](https://dl.acm.org/doi/abs/10.1145/2578856.2508172), whose abstract is:
 > JavaScript is the language of the ubiquitous Web, but it only poorly supports event-driven functional programs due to its single-threaded, asynchronous nature and lack of rich control flow operators. We present Whalesong, a compiler from Racket that generates JavaScript code that masks these problems. We discuss the implementation strategy using delimited continuations, an interface to the DOM, and an FFI for adapting JavaScript libraries to add new platform-dependent reactive features. In the process, we also describe extensions to Racket's functional event-driven programming model. We also briefly discuss the implementation details.
 
 (The full article is available online [here](https://cs.brown.edu/~sk/Publications/Papers/Published/yk-whalesong-racket-browser/paper.pdf).)
+
+# Criticism
 
 We should be well cognizant of newer features of JavaScript (well presented in MDN's series of articles beginning with [Introducing asynchronous JavaScript](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Asynchronous/Introducing)) and be able to defend the use of call/cc in the web browser.
 
