@@ -8,7 +8,7 @@ Please refer to [web-call.cc](https://web-call.cc/) and [Mashweb.Club](https://m
 
 "Typical modern user interactions are most likely impoverished because it is very difficult and expensive to create intricate interactions with many desirable affordances. The complexity will be unmanageable if event handling is programmed with callbacks, promises, and async/await, without anything more like the human processes that they must emulate."
 
-Please comment and share.
+***
 
 Here's a workable note added to a Linkedin connection request: "______, we have some similar tech interests. I have created a web framework that uses an interpreter running on top of JavaScript to implement a flexible control operator (syntax) for sequential event-driven programming, without callbacks, promises, or async/wait. Have a look: https://bit.ly/3lV1knf"
 
@@ -18,3 +18,7 @@ Please compare and contrast my elevator pitch with [the article on Whalesong pub
 (The full article is available online [here](https://cs.brown.edu/~sk/Publications/Papers/Published/yk-whalesong-racket-browser/paper.pdf).)
 
 We should be well cognizant of newer features of JavaScript (well presented in MDN's series of articles beginning with [Introducing asynchronous JavaScript](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Asynchronous/Introducing)) and be able to defend the use of call/cc in the web browser.
+
+***
+
+Please comment and share.
