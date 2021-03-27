@@ -2,7 +2,7 @@ Let's imagine what a cheap (USD 25 - 65 on Amazon.com for a decent one) game con
 
 [Let's google.](https://www.google.com/search?q=using+a+game+controller+to+interact+with+the+web)
 
-# Live demos (["Using the Gamepad API" on MDN]())
+# Live demos ()
 1. [Chris David Mills' demo on GitHub Pages](https://chrisdavidmills.github.io/gamepad-buttons/)
 1. [luser's demo on GitHub Pages](https://luser.github.io/gamepadtest/)
 1. [luser's complete example on GitHub Pages](https://developer.mozilla.org/en-US/docs/Web/API/Gamepad_API/Using_the_Gamepad_API#complete_example_displaying_gamepad_state)
@@ -17,6 +17,7 @@ Let's imagine what a cheap (USD 25 - 65 on Amazon.com for a decent one) game con
 
 # Other references
 
+1. ["Using the Gamepad API" on MDN](https://developer.mozilla.org/en-US/docs/Web/API/Gamepad_API/Using_the_Gamepad_API)
 1. ["Feature: WebHID (Human Interface Device)" on chromestatus.com](https://www.chromestatus.com/feature/5172464636133376)
 1. ["Connecting to uncommon HID devices" on web.dev](https://web.dev/hid/)
 1. ["Human interface devices on the web: a few quick examples"](https://web.dev/hid-examples/) - with demos
