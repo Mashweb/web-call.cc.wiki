@@ -6,3 +6,10 @@ Let's imagine what a cheap (USD 25 - 65 on Amazon.com for a decent one) game con
 1. [Chris David Mills' demo on GitHub Pages](https://chrisdavidmills.github.io/gamepad-buttons/)
 1. [luser's demo on GitHub Pages](https://luser.github.io/gamepadtest/)
 1. [luser's complete example on GitHub Pages](https://developer.mozilla.org/en-US/docs/Web/API/Gamepad_API/Using_the_Gamepad_API#complete_example_displaying_gamepad_state)
+1. [Hungry Fridge simple demo](https://end3r.github.io/Gamepad-API-Content-Kit/demo/demo.html)
+1. [Full version of Hungry Fridge](http://enclavegames.com/games/hungry-fridge/)
+1. [Demo mentioned in SmashingMagazine article](http://charliejwalter.net/gamepad/demos/main/)
+
+# Articles on using the gamepad API in web apps
+1. ["Using The Gamepad API In Web Games" on SmashingMagazine](https://www.smashingmagazine.com/2015/11/gamepad-api-in-web-games/)
+1. ["Navigating the web with a gamepad"](https://www.voorhoede.nl/en/blog/navigating-the-web-with-a-gamepad/)
