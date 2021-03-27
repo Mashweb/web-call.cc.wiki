@@ -25,4 +25,6 @@ Please compare and contrast my elevator pitch with [the article on Whalesong pub
 
 We should be well cognizant of newer features of JavaScript (well presented in MDN's series of articles beginning with [Introducing asynchronous JavaScript](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Asynchronous/Introducing)) and be able to defend the use of call/cc in the web browser.
 
+***
+
 **Please comment and share.**
