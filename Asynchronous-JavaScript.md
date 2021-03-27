@@ -14,6 +14,15 @@ Here I will dump links and key points related to asynchronous JavaScript.
 ## Miscellaneous but good articles
 1. ["An Animated Intro to RxJS" on css-tricks.com](https://css-tricks.com/animated-intro-rxjs/)
 
+# ReactiveX
+
+> ReactiveX is a combination of ideas from the observer and the iterator patterns and from functional programming.
+
+## Top sources
+1. ["An API for asynchronous programming with observable streams"](http://reactivex.io/)
+RxJS is just the JavaScript See []().
+1. ["The Interactive Extensions for JavaScript"](https://github.com/ReactiveX/IxJS)
+
 # Article series on MDN
 
 ## 
