@@ -8,9 +8,11 @@ Here I will dump links and key points related to asynchronous JavaScript.
 2. [RxJS Introduction/Overview](https://rxjs-dev.firebaseapp.com/guide/overview)
 3. ["RxJS: Reactive Extensions For JavaScript" on npmjs.com](https://www.npmjs.com/package/rxjs)
 4. [rxjs.live](https://www.rxjs.live/)
+5. [GitHub repo for version 6.x stable](https://github.com/ReactiveX/rxjs/tree/6.x)
+6. [RxJS documentation project](https://github.com/ReactiveX/rxjs/tree/6.x/docs_app)
 
 ## Miscellaneous but good articles
-1. ["An Animated Intro to RxJS"](https://css-tricks.com/animated-intro-rxjs/)
+1. ["An Animated Intro to RxJS" on css-tricks.com](https://css-tricks.com/animated-intro-rxjs/)
 
 # Article series on MDN
 
