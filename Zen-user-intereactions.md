@@ -7,6 +7,7 @@ Note that [the full list of HTML5 APIs](https://developer.mozilla.org/en-US/docs
 1. [HTML drag and drop](https://developer.mozilla.org/en-US/docs/Web/API/HTML_Drag_and_Drop_API)
 1. [File drag and drop](https://developer.mozilla.org/en-US/docs/Web/API/HTML_Drag_and_Drop_API/File_drag_and_drop)
 1. [Clipboard](https://developer.mozilla.org/en-US/docs/Web/API/Clipboard_API)
+1. [Intersection Observer API](https://developer.mozilla.org/en-US/docs/Web/API/Intersection_Observer_API) - well supported in browsers; see note [1] at the bottom of this page
 1. [Gamepad](https://developer.mozilla.org/en-US/docs/Web/API/Gamepad_API) - not just for Xbox or PS, see [MacWorld article](https://www.macworld.co.uk/how-to/use-ps4-xbox-controller-mac-3626259/) or [CNet article](https://www.cnet.com/how-to/how-to-connect-ps4-xbox-one-controller-to-a-mac/)
 1. [Fetch](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API) - a bit like jQuery.ajax(), but better
 1. [Canvas](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API)
@@ -19,3 +20,9 @@ Note that [the full list of HTML5 APIs](https://developer.mozilla.org/en-US/docs
 1. [Encrypted media](https://developer.mozilla.org/en-US/docs/Web/API/Encrypted_Media_Extensions_API)
 1. [File and directory entries](https://developer.mozilla.org/en-US/docs/Web/API/File_and_Directory_Entries_API) - don't use this until it is no longer marked experimental
 1. [File System Access](https://developer.mozilla.org/en-US/docs/Web/API/File_System_Access_API) - browser compatibility unknown, but this page's "See also" link leads us to a [demo that works on Chrome (see the section "Try it")](https://web.dev/file-system-access/)
+
+# Notes
+
+1. "The Intersection Observer API provides a way to asynchronously observe changes in the intersection of a target element with an ancestor element or with a top-level document's viewport.
+
+"Historically, detecting visibility of an element, or the relative visibility of two elements in relation to each other, has been a difficult task for which solutions have been unreliable and prone to causing the browser and the sites the user is accessing to become sluggish. As the web has matured, the need for this kind of information has grown. Intersection information is needed for many reasons, such as... ."
