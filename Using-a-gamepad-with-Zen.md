@@ -21,3 +21,4 @@ Let's imagine what a cheap (USD 25 - 65 on Amazon.com for a decent one) game con
 1. ["Feature: WebHID (Human Interface Device)" on chromestatus.com](https://www.chromestatus.com/feature/5172464636133376)
 1. ["Connecting to uncommon HID devices" on web.dev](https://web.dev/hid/)
 1. ["Human interface devices on the web: a few quick examples"](https://web.dev/hid-examples/) - with demos
+1. [WebApiStudio.com](https://webapistudio.com/#/)
