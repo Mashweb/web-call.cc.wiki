@@ -36,23 +36,23 @@ program editor](https://web-call.cc/visual-programming.html)).
 ***
 
 # Operations on highlighted sentences
-1.    * Can un-highlight uninteresting sentences
-1.    * Can add the next or previous sentence to highlighting 
-1.    * Can highlight sentences manually by clicking on a sentence
-1.    * Can add a comment to a sentence
-1.    * Can click one or more sentences and "get more like this" to expand the search
+1.    Can un-highlight uninteresting sentences
+1.    Can add the next or previous sentence to highlighting 
+1.    Can highlight sentences manually by clicking on a sentence
+1.    Can add a comment to a sentence
+1.    Can click one or more sentences and "get more like this" to expand the search
 
 ***
 
 # Operations on documents
-1.    * Can extract all highlighted sentences
-1.    * Can do DOM operations like create an outline of the headings and highlight those that contain highlighted sentences
-1.    * For documents that don't use headings, can construct effective outline based on DOM  structure
-1.    * Can hide and unhide sections 
-1.    * Can pull in linked documents and search them with same criteria
+1.    Can extract all highlighted sentences
+1.    Can do DOM operations like create an outline of the headings and highlight those that contain highlighted sentences
+1.    For documents that don't use headings, can construct effective outline based on DOM  structure
+1.    Can hide and unhide sections 
+1.    Can pull in linked documents and search them with same criteria
 
 ***
 
 # Paragraphs
-1.    * Can have all of the same capabilities for paragraphs instead of sentences (and might even be easier)
-1.    * Can do DOM aware operations like get intro paragraph and/or closing paragraph for every section
+1.    Can have all of the same capabilities for paragraphs instead of sentences (and might even be easier)
+1.    Can do DOM aware operations like get intro paragraph and/or closing paragraph for every section
