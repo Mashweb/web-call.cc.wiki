@@ -13,3 +13,4 @@ Note that [the full list of HTML5 APIs](https://developer.mozilla.org/en-US/docs
 1. [Contact picker](https://developer.mozilla.org/en-US/docs/Web/API/Contact_Picker_API)
 1. [Content index](https://developer.mozilla.org/en-US/docs/Web/API/Content_Index_API) - experimental, not well supported by browsers
 1. [Encrypted media](https://developer.mozilla.org/en-US/docs/Web/API/Encrypted_Media_Extensions_API)
+1. [File and directory entries](https://developer.mozilla.org/en-US/docs/Web/API/File_and_Directory_Entries_API) - don't use this until it is no longer marked experimental
