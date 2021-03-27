@@ -13,6 +13,7 @@ Note that [the full list of HTML5 APIs](https://developer.mozilla.org/en-US/docs
 1. [Navigation Timing API](https://developer.mozilla.org/en-US/docs/Web/API/Navigation_timing_API)
 1. [Gamepad](https://developer.mozilla.org/en-US/docs/Web/API/Gamepad_API) - not just for Xbox or PS, see [MacWorld article](https://www.macworld.co.uk/how-to/use-ps4-xbox-controller-mac-3626259/) or [CNet article](https://www.cnet.com/how-to/how-to-connect-ps4-xbox-one-controller-to-a-mac/)
 1. [Fetch](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API) - a bit like jQuery.ajax(), but better
+1. [Screen Capture API](https://developer.mozilla.org/en-US/docs/Web/API/Screen_Capture_API) - well supported for desktop browsers
 1. [Media Source API](https://developer.mozilla.org/en-US/docs/Web/API/Media_Source_Extensions_API)
 1. [MediaStream Recording API](https://developer.mozilla.org/en-US/docs/Web/API/MediaStream_Recording_API)
 1. [Canvas](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API)
