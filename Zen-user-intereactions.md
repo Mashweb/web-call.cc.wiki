@@ -4,7 +4,7 @@ I envision that there will be various levels and classes of Zen user interaction
 
 Note that [the full list of HTML5 APIs](https://developer.mozilla.org/en-US/docs/Web/API) is quite long, but here are some that might interest us the most:
 
-1. [drag and drop](https://developer.mozilla.org/en-US/docs/Web/API/HTML_Drag_and_Drop_API)
+1. [HTML drag and drop](https://developer.mozilla.org/en-US/docs/Web/API/HTML_Drag_and_Drop_API)
 1. [File drag and drop](https://developer.mozilla.org/en-US/docs/Web/API/HTML_Drag_and_Drop_API/File_drag_and_drop)
 1. [Clipboard](https://developer.mozilla.org/en-US/docs/Web/API/Clipboard_API)
 1. [Gamepad](https://developer.mozilla.org/en-US/docs/Web/API/Gamepad_API) - not just for Xbox or PS, see [MacWorld article](https://www.macworld.co.uk/how-to/use-ps4-xbox-controller-mac-3626259/) or [CNet article](https://www.cnet.com/how-to/how-to-connect-ps4-xbox-one-controller-to-a-mac/)
