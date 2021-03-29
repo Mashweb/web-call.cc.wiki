@@ -14,8 +14,11 @@ You already have the document.
 Google might have some Boolean logic, but ... still.
 You want to be able to do Boolean logic.
 Would like to do:
+
     `(IN-ONE-SENTENCE "Internet" AND ((AS-IN "programming" "Scheme") OR "Lisp"))`
+
 (Did Google take out their Boolean search features?)
+
 Grab an NLP toolkit in Scheme?
 
 -> Tom will look for quick hacks, but in this case we already have the document(s) of interest.
