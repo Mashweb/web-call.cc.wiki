@@ -82,9 +82,9 @@ Main means of implementing the dragging and dropping of web pages onto the Zen H
 * Text like page title or `<h1>` headers.
 
 ## Specify complex search criteria
-       * Words and logical operators
-       * Possibly with stemming and other capabilities behind the scenes (change words based upon tense, nouns, synonyms, other NLP tricks for word matching and sentence understanding)
-       * Hit the search button (Maybe also looking for more web pages like this. "What would Google use to find other documents like this?" Word frequencies, etc. Which words are fairly rare?)
+* Words and logical operators
+* Possibly with stemming and other capabilities behind the scenes (change words based upon tense, nouns, synonyms, other NLP tricks for word matching and sentence understanding)
+* Hit the search button (Maybe also looking for more web pages like this. "What would Google use to find other documents like this?" Word frequencies, etc. Which words are fairly rare?)
 
 ## Sentences in the documents that match the criteria are highlighted
 Insert <span> tags.
@@ -93,9 +93,9 @@ Insert <span> tags.
 Put anchor tags in the <span> tags. There is a way to force the browser (tab ordering and _____) to the next form.
 
 -> Look at what external web services provide, e.g.:
-    * Wolfram Alpha
-    * Semantic Scholar
-    * (Another website a bit like Semantic Scholar whose name Tom can't immediately recall)
+* Wolfram Alpha
+* Semantic Scholar
+* (Another website a bit like Semantic Scholar whose name Tom can't immediately recall)
 
 ***
 
