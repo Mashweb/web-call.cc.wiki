@@ -24,7 +24,7 @@ Alan's sketch shows boxes for several documents.
 Got it.
 1.    Search understands the DOM structure, not just plain text
 Outline on the left of the page.
-Headings (<h1>, ...)
+Headings (h1, ...)
 IEEE
 AAAI.org (?)
 1.    Can augment with domain-specific search capabilities, e.g. chemistry, biology, computer science
