@@ -77,10 +77,9 @@ Main means of implementing the dragging and dropping of web pages onto the Zen H
     * Clipboard
 
 ## Web pages (documents) are displayed as thumbnails with the active one differentiated from the others
-
-    * Scaled?
-    * Image snapshot using a web service.
-    *Text like page title or `<h1>` headers.
+* Scaled?
+* Image snapshot using a web service.
+*Text like page title or `<h1>` headers.
 
 ## Specify complex search criteria
        * Words and logical operators
