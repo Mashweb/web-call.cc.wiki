@@ -18,17 +18,17 @@ Would like to do:
 Grab an NLP toolkit in Scheme?
 -> Tom will look for quick hacks, but in this case we already have the document(s) of interest.
 SEMANTICS in search algorithm
-1.    We can search documents from multiple sources at the same time
+## We can search documents from multiple sources at the same time
 Alan's sketch shows boxes for several documents.
 -> Tom will research access of an embedded iframe.
-1.    We are interested in sentences or paragraphs, not just words
+## We are interested in sentences or paragraphs, not just words
 Got it.
-1.    Search understands the DOM structure, not just plain text
+## Search understands the DOM structure, not just plain text
 Outline on the left of the page.
 Headings (h1, ...)
 IEEE
 AAAI.org (?)
-1.    Can augment with domain-specific search capabilities, e.g. chemistry, biology, computer science
+## Can augment with domain-specific search capabilities, e.g. chemistry, biology, computer science
 NLP again. Taxonomies, dictionaries, conventions.
 Plug-in capability.
 
