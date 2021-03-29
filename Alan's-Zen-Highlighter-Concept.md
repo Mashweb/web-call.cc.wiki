@@ -5,6 +5,7 @@ Tom says: There are a lot of tasks embedded in building the Zen Highlighter, so 
 
 # Key ideas
 1.    We are not stuck with the search capabilities of the document provider or the browser
+
 Many websites provide keyword or other simple search, but it is not very powerful.
 This is just within a document, a fine-grain search.
 Google has "site:xyz.edu", but it's not very fine-grain.
