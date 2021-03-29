@@ -5,7 +5,7 @@ Tom says: There are a lot of tasks embedded in building the Zen Highlighter, so 
 
 # Key ideas
 
-## We are not stuck with the search capabilities of the document provider or the browser
+## 1. We are not stuck with the search capabilities of the document provider or the browser
 
 Many websites provide keyword or other simple search, but it is not very powerful.
 This is just within a document, a fine-grain search.
@@ -24,15 +24,15 @@ Grab an NLP toolkit in Scheme?
 -> Tom will look for quick hacks, but in this case we already have the document(s) of interest.
 The Zen Highlighter should have (or must have) SEMANTICS in its search algorithm.
 
-## We can search documents from multiple sources at the same time
+## 2. We can search documents from multiple sources at the same time
 Alan's sketch shows boxes for several documents.
 
 -> Tom will research access of an embedded iframe.
 
-## We are interested in sentences or paragraphs, not just words
+## 3. We are interested in sentences or paragraphs, not just words
 Got it.
 
-## Search understands the DOM structure, not just plain text
+## 4. Search understands the DOM structure, not just plain text
 Outline on the left of the page.
 * Headings (`<h1>`, ...)
 
@@ -40,7 +40,7 @@ The search should suggest related publications on such websites as:
 * IEEE
 * AAAI.org (?)
 
-## Can augment with domain-specific search capabilities, e.g. chemistry, biology, computer science
+## 5. Can augment with domain-specific search capabilities, e.g. chemistry, biology, computer science
 
 NLP again. Taxonomies, dictionaries, conventions.
 
