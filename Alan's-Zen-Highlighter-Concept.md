@@ -48,7 +48,7 @@ program editor](https://web-call.cc/visual-programming.html)).
 ***
 
 # Scenario
-1.    Grab some web pages and drop into Zen Highlighter page
+## Grab some web pages and drop into Zen Highlighter page
 Tom has an example of working with HTML5 APIs like the Drag and Drop API.
 There is another API that might be interesting:
     https://developer.mozilla.org/en-US/docs/Web/API/Gamepad_API/Using_the_Gamepad_API
@@ -58,17 +58,17 @@ Main tools (?):
     HTML drag and drop
     File drag and drop
     Clipboard
-1.    Web pages (documents) are displayed as thumbnails with the active one differentiated from the others
+## Web pages (documents) are displayed as thumbnails with the active one differentiated from the others
 Scaled?
 Image snapshot using a web service.
 Text like page title or <h1> headers.
-1.    Specify complex search criteria
+## Specify complex search criteria
        * Words and logical operators
        * Possibly with stemming and other capabilities behind the scenes (change words based upon tense, nouns, synonyms, other NLP tricks for word matching and sentence understanding)
        * Hit the search button (Maybe also looking for more web pages like this. "What would Google use to find other documents like this?" Word frequencies, etc. Which words are fairly rare?)
-1.    Sentences in the documents that match the criteria are highlighted
+## Sentences in the documents that match the criteria are highlighted
 Insert <span> tags.
-1.    Next/previous buttons to jump to highlighted sentences
+## Next/previous buttons to jump to highlighted sentences
 Put anchor tags in the <span> tags. There is a way to force the browser (tab ordering and _____) to the next form.
 
 -> Look at what external web services provide, e.g.:
