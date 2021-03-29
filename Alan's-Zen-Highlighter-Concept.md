@@ -61,7 +61,7 @@ Main tools (?):
 ## Web pages (documents) are displayed as thumbnails with the active one differentiated from the others
 Scaled?
 Image snapshot using a web service.
-Text like page title or <h1> headers.
+Text like page title or `<h1>` headers.
 ## Specify complex search criteria
        * Words and logical operators
        * Possibly with stemming and other capabilities behind the scenes (change words based upon tense, nouns, synonyms, other NLP tricks for word matching and sentence understanding)
