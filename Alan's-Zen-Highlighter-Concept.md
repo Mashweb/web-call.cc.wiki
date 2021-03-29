@@ -35,6 +35,8 @@ Got it.
 ## Search understands the DOM structure, not just plain text
 Outline on the left of the page.
 * Headings (`<h1>`, ...)
+
+The search should suggest related publications on such websites as:
 * IEEE
 * AAAI.org (?)
 
@@ -42,7 +44,7 @@ Outline on the left of the page.
 
 NLP again. Taxonomies, dictionaries, conventions.
 
-Plug-in capability.
+A plug-in capability for Zen.
 
 Tom says:
 
