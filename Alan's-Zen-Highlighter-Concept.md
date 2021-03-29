@@ -4,6 +4,7 @@ Updates: 3/26/2021
 Tom says: There are a lot of tasks embedded in building the Zen Highlighter, so let's break this down.
 
 # Key ideas
+
 ## We are not stuck with the search capabilities of the document provider or the browser
 
 Many websites provide keyword or other simple search, but it is not very powerful.
@@ -13,23 +14,31 @@ You already have the document.
 Google might have some Boolean logic, but ... still.
 You want to be able to do Boolean logic.
 Would like to do:
-    (IN-ONE-SENTENCE "Internet" AND ((AS-IN "programming" "Scheme") OR "Lisp"))
+    `(IN-ONE-SENTENCE "Internet" AND ((AS-IN "programming" "Scheme") OR "Lisp"))`
 (Did Google take out their Boolean search features?)
 Grab an NLP toolkit in Scheme?
+
 -> Tom will look for quick hacks, but in this case we already have the document(s) of interest.
 SEMANTICS in search algorithm
+
 ## We can search documents from multiple sources at the same time
 Alan's sketch shows boxes for several documents.
+
 -> Tom will research access of an embedded iframe.
+
 ## We are interested in sentences or paragraphs, not just words
 Got it.
+
 ## Search understands the DOM structure, not just plain text
 Outline on the left of the page.
-Headings (h1, ...)
-IEEE
-AAAI.org (?)
+* Headings (`<h1>`, ...)
+* IEEE
+* AAAI.org (?)
+
 ## Can augment with domain-specific search capabilities, e.g. chemistry, biology, computer science
+
 NLP again. Taxonomies, dictionaries, conventions.
+
 Plug-in capability.
 
 Tom says:
@@ -49,41 +58,49 @@ program editor](https://web-call.cc/visual-programming.html)).
 
 # Scenario
 ## Grab some web pages and drop into Zen Highlighter page
+
 Tom has an example of working with HTML5 APIs like the Drag and Drop API.
+
 There is another API that might be interesting:
-    https://developer.mozilla.org/en-US/docs/Web/API/Gamepad_API/Using_the_Gamepad_API
-See https://developer.mozilla.org/en-US/docs/Web/API
-See [https://github.com/Mashweb/web-call.cc/wiki/Zen-user-intereactions](https://github.com/Mashweb/web-call.cc/wiki/Zen-user-intereactions).
-Main tools (?):
-    HTML drag and drop
-    File drag and drop
-    Clipboard
+    * See https://developer.mozilla.org/en-US/docs/Web/API/Gamepad_API/Using_the_Gamepad_API
+    * See https://developer.mozilla.org/en-US/docs/Web/API
+    * See [https://github.com/Mashweb/web-call.cc/wiki/Zen-user-intereactions](https://github.com/Mashweb/web-call.cc/wiki/Zen-user-intereactions).
+
+Main means of implementing the dragging and dropping of web pages onto the Zen Highlighter page:
+    * HTML drag and drop
+    * File drag and drop
+    * Clipboard
+
 ## Web pages (documents) are displayed as thumbnails with the active one differentiated from the others
-Scaled?
-Image snapshot using a web service.
-Text like page title or `<h1>` headers.
+    * Scaled?
+    * Image snapshot using a web service.
+    *Text like page title or `<h1>` headers.
+
 ## Specify complex search criteria
        * Words and logical operators
        * Possibly with stemming and other capabilities behind the scenes (change words based upon tense, nouns, synonyms, other NLP tricks for word matching and sentence understanding)
        * Hit the search button (Maybe also looking for more web pages like this. "What would Google use to find other documents like this?" Word frequencies, etc. Which words are fairly rare?)
+
 ## Sentences in the documents that match the criteria are highlighted
 Insert <span> tags.
+
 ## Next/previous buttons to jump to highlighted sentences
 Put anchor tags in the <span> tags. There is a way to force the browser (tab ordering and _____) to the next form.
 
 -> Look at what external web services provide, e.g.:
-Wolfram Alpha
-Semantic Scholar
-(Another like Semantic Scholar)
+    * Wolfram Alpha
+    * Semantic Scholar
+    * (Another website a bit like Semantic Scholar whose name Tom can't immediately recall)
+
 ***
 
 # Operations on highlighted sentences
-1.    Can un-highlight uninteresting sentences
-1.    Can add the next or previous sentence to highlighting 
+* Can un-highlight uninteresting sentences
+* Can add the next or previous sentence to highlighting 
 (Grow your selection.)
-1.    Can highlight sentences manually by clicking on a sentence
-1.    Can add a comment to a sentence
-1.    Can click one or more sentences and "get more like this" to expand the search
+* Can highlight sentences manually by clicking on a sentence
+* Can add a comment to a sentence
+* Can click one or more sentences and "get more like this" to expand the search
 In the rest of the document or in the set of documents you have.
 
 -> Tom will make a pointer to a web service and browser plugin that allows you to annotate any web page.
@@ -91,26 +108,26 @@ In the rest of the document or in the set of documents you have.
 ***
 
 # Operations on documents
-1.    Can extract all highlighted sentences
+* Can extract all highlighted sentences
 Pull them out and put them into another document.
-1.    Can do DOM operations like create an outline of the headings and highlight those that contain highlighted sentences
-Skimming and scanning like every first sentence and every first paragraph.
-Hide everything else.
-Folding editor or Safari's Reader Mode.
-1.    For documents that don't use headings, can construct effective outline based on DOM structure
+* Can do DOM operations like create an outline of the headings and highlight those that contain highlighted sentences
+    * Skimming and scanning like every first sentence and every first paragraph.
+    * Hide everything else.
+    * Folding editor or Safari's Reader Mode.
+* For documents that don't use headings, can construct effective outline based on DOM structure
 Maybe.
-1.    Can hide and unhide sections 
+* Can hide and unhide sections 
 OK.
-1.    Can pull in linked documents and search them with same criteria
+* Can pull in linked documents and search them with same criteria
 OK.
 
 ***
 
 # Paragraphs
-1.    Can have all of the same capabilities for paragraphs instead of sentences (and might even be easier)
+* Can have all of the same capabilities for paragraphs instead of sentences (and might even be easier)
 OK.
 Also section level.
-1.    Can do DOM aware operations like get intro paragraph and/or closing paragraph for every section
+* Can do DOM aware operations like get intro paragraph and/or closing paragraph for every section
 OK.
 
 ***
