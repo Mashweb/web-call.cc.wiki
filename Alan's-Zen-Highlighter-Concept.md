@@ -146,4 +146,6 @@ I have begun editing a wiki page that will help us adapt and adopt some of your 
 
 Note that it is easy to "embed" videos in a Zen web page.  (See [how easy it is to "embed" a YouTube video in a GitHub wiki](https://stackoverflow.com/a/16079387), for example.)  That is actually something I would like to do, because I find prominent people are often interviewed for the news.
 
-I will work on your ideas some more later today, Alan. You have come up with a lot of good ideas. I don't want to shoot them down. Let's see how we can develop them quickly so they can help tech savvy people like us. ;-) -Tom
+I will work on your ideas some more later today, Alan. You have come up with a lot of good ideas. I don't want to shoot them down. Let's see how we can develop them quickly so they can help tech savvy people like us. ;-)
+
+-Tom
