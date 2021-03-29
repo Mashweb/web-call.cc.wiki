@@ -4,7 +4,7 @@ Updates: 3/26/2021
 Tom says: There are a lot of tasks embedded in building the Zen Highlighter, so let's break this down.
 
 # Key ideas
-1.    We are not stuck with the search capabilities of the document provider or the browser
+* We are not stuck with the search capabilities of the document provider or the browser
 
 Many websites provide keyword or other simple search, but it is not very powerful.
 This is just within a document, a fine-grain search.
