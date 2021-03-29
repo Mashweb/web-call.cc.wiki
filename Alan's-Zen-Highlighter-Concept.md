@@ -22,7 +22,7 @@ Would like to do:
 Grab an NLP toolkit in Scheme?
 
 -> Tom will look for quick hacks, but in this case we already have the document(s) of interest.
-SEMANTICS in search algorithm
+The Zen Highlighter should have (or must have) SEMANTICS in its search algorithm.
 
 ## We can search documents from multiple sources at the same time
 Alan's sketch shows boxes for several documents.
